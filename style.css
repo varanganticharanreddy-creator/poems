@@ -1,0 +1,136 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: 'Merriweather', serif;
+    background: #fff7f8;
+    color: #333;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: #c06c84;
+}
+
+/* Header */
+header {
+    background: #f8e1eb;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.header-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #d64161;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+    margin: 0;
+    color: #d64161;
+}
+
+header p {
+    font-size: 1.2em;
+    color: #333;
+}
+
+/* Navigation */
+nav {
+    text-align: center;
+    margin: 20px 0;
+}
+
+nav a {
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #d64161;
+}
+
+/* Music Button */
+.music-btn {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.music-btn button {
+    background: #d64161;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.music-btn button:hover {
+    background: #c06c84;
+}
+
+/* Poems */
+.poem {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ffeef4;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.poem.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.poem h2 {
+    font-family: 'Playfair Display', serif;
+    color: #d64161;
+    text-align: center;
+}
+
+.poem p {
+    white-space: pre-line;
+    font-size: 1.1em;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #f8e1eb;
+    color: #333;
+}
+
+/* Responsive */
+@media(max-width: 600px){
+    header h1 {
+        font-size: 2em;
+    }
+
+    .poem p {
+        font-size: 1em;
+    }
+}
